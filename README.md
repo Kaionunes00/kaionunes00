@@ -6,11 +6,11 @@ Desenvolvedor full stack na **RF Group** e estudante de **Engenharia de Computa�
 
 **Experiência**
 
-- **RF Group** · Desenvolvedor — crio e mantenho os sistemas internos da empresa e desenvolvo automações com bots para os processos do dia a dia, integrando serviços e bancos de dados.
+- **RF Group** · Desenvolvedor — crio e mantenho os sistemas internos da empresa e desenvolvo automações para os processos do dia a dia: robôs em Python e Selenium que coletam dados de sistemas web, análise dos resultados com IA (Gemini) e relatórios em planilha e PDF, com dados pessoais removidos antes de qualquer envio à IA.
 - **[Loading Júnior](https://loadingjr.com.br/)** · Empresa júnior da UFC — sites para clientes e projetos da própria empresa, como o site institucional e a landing page do Urna Loading.
 
 **Foco atual:** TypeScript, React, Next.js, Node.js e React Native<br />
-**Interesses:** web, mobile, back-end, banco de dados, infraestrutura e automação<br />
+**Interesses:** web, mobile, back-end, banco de dados, infraestrutura, automação e IA aplicada<br />
 **Localização:** Sobral, Ceará — Brasil
 
 ## Tecnologias
@@ -23,8 +23,13 @@ Desenvolvedor full stack na **RF Group** e estudante de **Engenharia de Computa�
 
 <p>
   <b>Backend</b><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c&theme=dark" alt="Node.js, Express, Python, Java e C" /><br />
-  <sub>Node.js · Express.js · Python · Java · C</sub>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,flask,java,c&theme=dark" alt="Node.js, Express, Python, FastAPI, Flask, Java e C" /><br />
+  <sub>Node.js · Express.js · Python · FastAPI · Flask · Java · C</sub>
+</p>
+
+<p>
+  <b>IA</b><br />
+  <sub>LangChain · RAG com FAISS · Gemini · Streamlit</sub>
 </p>
 
 <p>
@@ -35,8 +40,8 @@ Desenvolvedor full stack na **RF Group** e estudante de **Engenharia de Computa�
 
 <p>
   <b>Banco de dados</b><br />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma&theme=dark" alt="PostgreSQL, MySQL, Supabase e Prisma" /><br />
-  <sub>PostgreSQL · MySQL · Supabase · Prisma ORM · Knex.js</sub>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma&theme=dark" alt="PostgreSQL, MySQL, SQLite, Supabase e Prisma" /><br />
+  <sub>PostgreSQL · MySQL · SQLite · Supabase · Prisma ORM · Knex.js</sub>
 </p>
 
 <p>
@@ -48,6 +53,20 @@ Desenvolvedor full stack na **RF Group** e estudante de **Engenharia de Computa�
 ## Projetos em destaque
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FinApp</h3>
+      <p>Controle financeiro pessoal: receitas, despesas, gráficos e metas de economia. Roda localmente num único arquivo de banco, sem anúncios nem rastreadores, com 257 testes automatizados e CI.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>SQLite</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/Kaionunes00/finapp">Repositório</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CommunityLab</h3>
+      <p>Lê as conversas de uma comunidade digital e devolve conteúdo pronto: posts, newsletter, cases e FAQ. Análise com LLM, roteamento por relevância e painel de curadoria. Projeto do Hackathon ONE (Oracle Next Education e Alura).</p>
+      <p><code>Python</code> <code>LLM</code> <code>Streamlit</code> <code>OCI Object Storage</code></p>
+      <p><a href="https://github.com/Kaionunes00/Hackhaton">Repositório</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>BruxiControl</h3>
